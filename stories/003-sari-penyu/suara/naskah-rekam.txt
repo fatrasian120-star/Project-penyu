@@ -1,0 +1,33 @@
+=== VERSI BERKESINAMBUNGAN (disarankan: rekam sekali jalan, tempel ke ElevenLabs) ===
+Aku menemukan puluhan TELUR di pasir pantai, dan temanku mau mengambilnya.
+
+Namaku Sari, kelas empat SD, anak nelayan di pesisir Jawa. Subuh itu, pukul 5, aku melihat jejak lebar di pasir, seperti bekas ban kecil. Di ujungnya ada lubang yang sudah ditimbun. Bimo, teman sekelasku, ikut melihatnya.
+
+Bimo menggali pasirnya dan tertawa. Telur! Enak digoreng! Ambil saja!
+
+Aku tidak berteriak. Aku menimbun lubang itu lagi pelan-pelan, lalu menancapkan sebatang kayu sebagai tanda.
+
+Tiap sore aku menjaga sarang itu, dan Bimo mengejekku makin KERAS. Hari demi hari berlalu. Dua bulan kemudian, pasir di sarang itu mulai bergerak.
+
+Kamu tahu, satu sarang penyu bisa berisi hampir seratus telur. Pasir hangat mengeraminya sekitar enam puluh hari. Semua penyu di Indonesia dilindungi undang-undang. Para tukik menemukan laut dengan mengikuti lereng pantai dan cahaya bulan di air.
+
+Malam itu, puluhan tukik kecil keluar dan berlari ke laut. Bimo berdiri diam, lalu mematikan senternya. Pelan-pelan ia berbisik, Sari, boleh AKU ikut jaga?
+
+=== PER ADEGAN (15 adegan, beri jeda ~0,5 dtk antar baris) ===
+[01] Aku menemukan puluhan TELUR di pasir pantai, dan temanku mau mengambilnya.
+[02] Namaku Sari, kelas empat SD, anak nelayan di pesisir Jawa.
+[03] Subuh itu, pukul 5, aku melihat jejak lebar di pasir, seperti bekas ban kecil.
+[04] Di ujungnya ada lubang yang sudah ditimbun. Bimo, teman sekelasku, ikut melihatnya.
+[05] Bimo menggali pasirnya dan tertawa. Telur! Enak digoreng! Ambil saja!
+[06] Aku tidak berteriak. Aku menimbun lubang itu lagi pelan-pelan,
+[07] lalu menancapkan sebatang kayu sebagai tanda.
+[08] Tiap sore aku menjaga sarang itu, dan Bimo mengejekku makin KERAS.
+[09] Hari demi hari berlalu. Dua bulan kemudian, pasir di sarang itu mulai bergerak.
+[10] Kamu tahu, satu sarang penyu bisa berisi hampir seratus telur.
+[11] Pasir hangat mengeraminya sekitar enam puluh hari.
+[12] Semua penyu di Indonesia dilindungi undang-undang.
+[13] Para tukik menemukan laut dengan mengikuti lereng pantai dan cahaya bulan di air.
+[14] Malam itu, puluhan tukik kecil keluar dan berlari ke laut.
+[15] Bimo berdiri diam, lalu mematikan senternya. Pelan-pelan ia berbisik, Sari, boleh AKU ikut jaga?
+
+Saran suara: sama seperti cerita 002 (Selva - Calm, Warm, Clear). Huruf KAPITAL = tekanan kata.

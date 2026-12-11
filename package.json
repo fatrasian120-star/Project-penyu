@@ -1,0 +1,6 @@
+{
+  "name": "cerita-engine",
+  "private": true,
+  "description": "Renderer WebGL (Chromium headless) untuk cerita-engine",
+  "dependencies": { "playwright": "1.49.1" }
+}

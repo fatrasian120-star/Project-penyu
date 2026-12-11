@@ -1,0 +1,1390 @@
+{
+ "set": "pantai",
+ "tokoh": {
+  "hero": {
+   "kulit": "#d9a679",
+   "warna": "#f7f7f2",
+   "celana": "#c8312b",
+   "rok": "#c8312b",
+   "rambut": "#1a1118",
+   "gayaRambut": "kuncir",
+   "anak": true,
+   "tas": "#2f6fb0",
+   "dasi": "#c8312b",
+   "lengan": "pendek",
+   "kumis": false
+  },
+  "pengejek": {
+   "kulit": "#c98d5e",
+   "warna": "#f4f4ee",
+   "celana": "#c8312b",
+   "celanaPendek": true,
+   "rambut": "#15100e",
+   "gayaRambut": "rapi",
+   "anak": true,
+   "dasi": "#c8312b",
+   "lengan": "pendek",
+   "kumis": false
+  },
+  "teman1": {
+   "kulit": "#e0b088",
+   "warna": "#f4f4ee",
+   "celana": "#c8312b",
+   "rok": "#c8312b",
+   "rambut": "#2a1a12",
+   "gayaRambut": "kuncir",
+   "anak": true,
+   "dasi": "#c8312b",
+   "lengan": "pendek",
+   "kumis": false
+  },
+  "teman2": {
+   "kulit": "#b9794e",
+   "warna": "#f4f4ee",
+   "celana": "#c8312b",
+   "celanaPendek": true,
+   "rambut": "#120d0c",
+   "gayaRambut": "rapi",
+   "anak": true,
+   "dasi": "#c8312b",
+   "lengan": "pendek",
+   "kumis": false
+  }
+ },
+ "adegan": {
+  "1": {
+   "set": "pantai",
+   "waktu": "pagi",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.2,
+       0.9,
+       3.9
+      ],
+      "target": [
+       0.05,
+       0.3,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.6
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       0.9,
+       3.4
+      ],
+      "target": [
+       0.15,
+       0.3,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 0.6
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.36,
+     "aksi": "tunjuk",
+     "z": 0.1,
+     "hadap": 1,
+     "yaw": 0.7
+    },
+    {
+     "id": "pengejek",
+     "x": 0.82,
+     "aksi": "sombong",
+     "z": -0.5,
+     "hadap": -1,
+     "yaw": -0.5
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "gali": 1
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "judul",
+     "teks": "SARI & PENYU",
+     "sub": "Cerita Anak Pesisir",
+     "y": 0.105,
+     "skala": 0.8,
+     "mulai": 0.02,
+     "akhir": 0.78,
+     "rot": -4
+    }
+   ]
+  },
+  "2": {
+   "set": "pantai",
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "potong",
+    "lama": 0
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       2.4,
+       4.2,
+       8.6
+      ],
+      "target": [
+       0,
+       0.8,
+       -4
+      ],
+      "fov": 46,
+      "aper": 0.5
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.4,
+       1.35,
+       5.8
+      ],
+      "target": [
+       -0.1,
+       1.05,
+       0
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.38,
+     "aksi": "lambai",
+     "z": 0,
+     "hadap": 1,
+     "yaw": 0.45
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "lokasi",
+     "teks": "PESISIR JAWA",
+     "mulai": 0.25,
+     "akhir": 1,
+     "y": 0.075
+    }
+   ]
+  },
+  "3": {
+   "set": "pantai",
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "geser-kiri",
+    "lama": 0.45
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.3,
+       1.3,
+       3.4
+      ],
+      "target": [
+       0,
+       0,
+       -1.2
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0,
+       1.1,
+       2.2
+      ],
+      "target": [
+       0,
+       0,
+       -1.8
+      ],
+      "fov": 46,
+      "aper": 0.8
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.22,
+     "aksi": "tunjuk_laut",
+     "z": 0.5,
+     "hadap": 1,
+     "yaw": 1.1
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "jejak": true,
+     "jejakDari": -3.0,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "JEJAK LEBAR",
+     "warna": "kuning",
+     "x": 0.5,
+     "y": 0.11,
+     "mulai": 0.3,
+     "rot": -2
+    }
+   ]
+  },
+  "4": {
+   "set": "pantai",
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.4
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.7,
+       0.95,
+       3.9
+      ],
+      "target": [
+       -0.1,
+       0.3,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       -0.3,
+       1.0,
+       3.5
+      ],
+      "target": [
+       0,
+       0.3,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "aksi": "pikir",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.6
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "jejak": true,
+     "jejakDari": -3.0
+    }
+   ]
+  },
+  "5": {
+   "set": "pantai",
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "geser-kanan",
+    "lama": 0.45
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.2,
+       1.0,
+       4.6
+      ],
+      "target": [
+       0.1,
+       0.4,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.0,
+       4.0
+      ],
+      "target": [
+       0,
+       0.4,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "aksi": "pikir",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.6
+    },
+    {
+     "id": "pengejek",
+     "x": 0.98,
+     "aksi": "jalan",
+     "z": 0.2,
+     "jalan_ke": 0.72,
+     "mulai": 0.0,
+     "lama": 0.8,
+     "hadap": -1,
+     "aksi_akhir": "diam"
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "jejak": true,
+     "jejakDari": -3.0
+    }
+   ]
+  },
+  "6": {
+   "set": "pantai",
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "zoom",
+    "lama": 0.4
+   },
+   "fokus": "pengejek",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.1,
+       0.95,
+       4.0
+      ],
+      "target": [
+       0,
+       0.25,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.7
+     },
+     {
+      "t": 0.45,
+      "pos": [
+       0.2,
+       0.95,
+       3.9
+      ],
+      "target": [
+       0.05,
+       0.6,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 1.2
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.3,
+       0.95,
+       4.4
+      ],
+      "target": [
+       0.05,
+       0.82,
+       -0.3
+      ],
+      "fov": 44,
+      "aper": 1.5
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "pengejek",
+     "x": 0.62,
+     "aksi": "gali_pasir",
+     "z": -0.1,
+     "hadap": -1,
+     "yaw": -0.7,
+     "aksi_akhir": "tertawa",
+     "ganti": 0.5
+    },
+    {
+     "id": "hero",
+     "x": 0.16,
+     "aksi": "diam",
+     "z": 0.4,
+     "hadap": 1,
+     "yaw": 0.5
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "gali": [
+      0.1,
+      1
+     ]
+    }
+   ],
+   "bubble": {
+    "oleh": "pengejek",
+    "teks": "Telur! Enak digoreng! Ambil saja!",
+    "mulai": 0.45
+   },
+   "garis": "fokus"
+  },
+  "7": {
+   "set": "pantai",
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.5
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.6,
+       0.9,
+       3.4
+      ],
+      "target": [
+       0,
+       0.25,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 1.0
+     },
+     {
+      "t": 0.55,
+      "pos": [
+       -0.1,
+       0.85,
+       3.0
+      ],
+      "target": [
+       0.05,
+       0.25,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 1.0
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.3,
+       0.8,
+       2.7
+      ],
+      "target": [
+       0.1,
+       0.3,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 1.0
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.64,
+     "aksi": "gali_pasir",
+     "z": -0.1,
+     "hadap": -1,
+     "yaw": -0.6,
+     "aksi_akhir": "tanam",
+     "ganti": 0.55
+    },
+    {
+     "id": "pengejek",
+     "x": 0.14,
+     "aksi": "sombong",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.5
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "gali": [
+      1,
+      0
+     ],
+     "kayu": true,
+     "kayuT": 4.6
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "SARANG DITANDAI",
+     "warna": "hijau",
+     "x": 0.5,
+     "y": 0.12,
+     "mulai": 0.72,
+     "rot": -3
+    }
+   ]
+  },
+  "8": {
+   "set": "pantai",
+   "waktu": {
+    "dari": "siang",
+    "ke": "senja"
+   },
+   "trans": {
+    "jenis": "geser-atas",
+    "lama": 0.45
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -1.6,
+       1.1,
+       5.4
+      ],
+      "target": [
+       -0.1,
+       0.6,
+       -0.4
+      ],
+      "fov": 42,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       1.2,
+       1.1,
+       5.0
+      ],
+      "target": [
+       0.1,
+       0.6,
+       -0.4
+      ],
+      "fov": 42,
+      "aper": 0.8
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.38,
+     "aksi": "bangga",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.5
+    },
+    {
+     "id": "pengejek",
+     "x": 0.86,
+     "aksi": "tertawa",
+     "z": -0.4,
+     "hadap": -1,
+     "yaw": -0.4,
+     "mulai": 0.0
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "TIAP SORE",
+     "warna": "kuning",
+     "x": 0.5,
+     "y": 0.11,
+     "mulai": 0.1,
+     "rot": 2
+    }
+   ]
+  },
+  "9": {
+   "set": "pantai",
+   "waktu": {
+    "dari": "senja",
+    "ke": "malam"
+   },
+   "trans": {
+    "jenis": "geser-kiri",
+    "lama": 0.45
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.6,
+       1.1,
+       4.6
+      ],
+      "target": [
+       0,
+       0.3,
+       -0.3
+      ],
+      "fov": 44,
+      "aper": 0.7
+     },
+     {
+      "t": 0.55,
+      "pos": [
+       -0.2,
+       0.6,
+       2.6
+      ],
+      "target": [
+       0,
+       0.1,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 1.2
+     },
+     {
+      "t": 1,
+      "pos": [
+       0,
+       0.4,
+       2.0
+      ],
+      "target": [
+       0,
+       0.08,
+       -0.3
+      ],
+      "fov": 36,
+      "aper": 1.6
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.28,
+     "aksi": "kaget",
+     "z": 0.4,
+     "hadap": 1,
+     "yaw": 0.6
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "bergerak": 0.45
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "waktu",
+     "teks": "2 BULAN KEMUDIAN",
+     "ikon": "bulan",
+     "y": 0.2,
+     "mulai": 0.02,
+     "akhir": 0.5
+    }
+   ]
+  },
+  "10": {
+   "set": "pantai",
+   "waktu": "siang",
+   "trans": {
+    "jenis": "potong",
+    "lama": 0
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.3,
+       0.9,
+       1.9
+      ],
+      "target": [
+       0,
+       0.08,
+       -0.3
+      ],
+      "fov": 44,
+      "aper": 1.2
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       0.6,
+       1.4
+      ],
+      "target": [
+       0,
+       0.08,
+       -0.3
+      ],
+      "fov": 38,
+      "aper": 1.5
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "gali": 1,
+     "kayu": true
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "stat",
+     "angka": 100,
+     "awalan": "±",
+     "sub": "TELUR / SARANG",
+     "x": 0.5,
+     "y": 0.22,
+     "mulai": 0.25,
+     "skala": 0.85
+    }
+   ]
+  },
+  "11": {
+   "set": "pantai",
+   "waktu": "siang",
+   "trans": {
+    "jenis": "geser-kanan",
+    "lama": 0.45
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -1.2,
+       0.8,
+       3.8
+      ],
+      "target": [
+       0,
+       0.2,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 1.0
+     },
+     {
+      "t": 1,
+      "pos": [
+       1.0,
+       0.9,
+       3.6
+      ],
+      "target": [
+       0,
+       0.2,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 1.0
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.22,
+     "aksi": "bicara",
+     "z": 0.4,
+     "hadap": 1,
+     "yaw": 0.7
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "waktu",
+     "teks": "SEKITAR 60 HARI",
+     "ikon": "matahari",
+     "y": 0.2,
+     "mulai": 0.1,
+     "akhir": 0.8
+    }
+   ]
+  },
+  "12": {
+   "set": "pantai",
+   "waktu": "cerah",
+   "trans": {
+    "jenis": "potong",
+    "lama": 0
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.4,
+       1.3,
+       5.0
+      ],
+      "target": [
+       -0.1,
+       0.8,
+       -0.5
+      ],
+      "fov": 44,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       0,
+       1.2,
+       4.2
+      ],
+      "target": [
+       0,
+       0.7,
+       -0.5
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "aksi": "bicara",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.6
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "stiker",
+     "ikon": "hati",
+     "x": 0.75,
+     "y": 0.3,
+     "ukuran": 170,
+     "mulai": 0.35,
+     "rot": 10
+    },
+    {
+     "jenis": "chip",
+     "teks": "PENYU DILINDUNGI UU",
+     "warna": "hijau",
+     "x": 0.5,
+     "y": 0.12,
+     "mulai": 0.15,
+     "rot": -2
+    }
+   ]
+  },
+  "13": {
+   "set": "pantai",
+   "waktu": "malam",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.5
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0,
+       1.8,
+       3.6
+      ],
+      "target": [
+       0.3,
+       0,
+       -3.0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.3,
+       1.2,
+       2.2
+      ],
+      "target": [
+       0.4,
+       0.0,
+       -3.4
+      ],
+      "fov": 44,
+      "aper": 0.8
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "gali": 1,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "catatan",
+     "judul": "Tukik Mencari Laut",
+     "langkah": [
+      {
+       "ikon": "ombak",
+       "teks": "Ikuti lereng pantai"
+      },
+      {
+       "ikon": "bulan",
+       "teks": "Ikuti cahaya bulan di air"
+      }
+     ],
+     "kaki": "gelap, tanpa lampu",
+     "mulai": 0.05,
+     "durasiAnim": 3.4,
+     "y": 0.3,
+     "skala": 0.72
+    }
+   ]
+  },
+  "14": {
+   "set": "pantai",
+   "waktu": "malam",
+   "trans": {
+    "jenis": "geser-atas",
+    "lama": 0.45
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0,
+       1.3,
+       2.8
+      ],
+      "target": [
+       0,
+       0.0,
+       -1.8
+      ],
+      "fov": 44,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0,
+       0.55,
+       0.7
+      ],
+      "target": [
+       0,
+       0.0,
+       -3.0
+      ],
+      "fov": 42,
+      "aper": 1.0
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "gali": 1,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "tukik",
+     "x": 0.5,
+     "z0": -0.3,
+     "z1": -3.2,
+     "skala": 3.0,
+     "n": 16,
+     "mulai": 0.05,
+     "akhir": 0.95,
+     "tunda": 0.4
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ]
+  },
+  "15": {
+   "set": "pantai",
+   "waktu": "malam",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.5
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.3,
+       1.0,
+       5.2
+      ],
+      "target": [
+       0,
+       0.6,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.0,
+       4.4
+      ],
+      "target": [
+       0,
+       0.7,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "pengejek",
+     "x": 0.66,
+     "aksi": "pegang_senter",
+     "z": 0.3,
+     "hadap": -1,
+     "yaw": -0.5,
+     "aksi_akhir": "senter_mati",
+     "ganti": 0.55
+    },
+    {
+     "id": "hero",
+     "x": 0.34,
+     "aksi": "senang",
+     "z": 0.2,
+     "hadap": 1,
+     "yaw": 0.5
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "gali": 1,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "tukik",
+     "x": 0.5,
+     "z0": -0.3,
+     "z1": -3.2,
+     "skala": 3.0,
+     "n": 6,
+     "mulai": 0.0,
+     "akhir": 1,
+     "tunda": 0.2
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ]
+  },
+  "16": {
+   "set": "pantai",
+   "waktu": "malam",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.5
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.1,
+       1.1,
+       4.2
+      ],
+      "target": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 40,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.15,
+       3.4
+      ],
+      "target": [
+       0,
+       1.05,
+       0
+      ],
+      "fov": 36,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "pengejek",
+     "x": 0.62,
+     "aksi": "malu",
+     "z": 0.3,
+     "hadap": -1,
+     "yaw": -0.5
+    },
+    {
+     "id": "hero",
+     "x": 0.36,
+     "aksi": "tepuk",
+     "z": 0.2,
+     "hadap": 1,
+     "yaw": 0.5
+    },
+    {
+     "id": "teman1",
+     "x": 0.14,
+     "aksi": "lambai",
+     "z": 0.6,
+     "hadap": 1,
+     "yaw": 0.5
+    }
+   ],
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "gali": 1,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ],
+   "partikel": [
+    "kilau",
+    "kelopak"
+   ],
+   "sinar": 0.5,
+   "kartu": [
+    {
+     "jenis": "stiker",
+     "ikon": "bintang",
+     "x": 0.8,
+     "y": 0.24,
+     "ukuran": 150,
+     "mulai": 0.5,
+     "rot": 12
+    }
+   ]
+  }
+ }
+}

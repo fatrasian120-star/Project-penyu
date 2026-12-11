@@ -1,0 +1,1427 @@
+{
+ "tts": "none",
+ "suara": "id-ID-ArdiNeural",
+ "bahasa": "id",
+ "musik": true,
+ "tokoh": {
+  "hero": {
+   "kulit": "#d9a679",
+   "warna": "#f7f7f2",
+   "celana": "#c8312b",
+   "rok": "#c8312b",
+   "rambut": "#1a1118",
+   "gayaRambut": "kuncir",
+   "anak": true,
+   "tas": "#2f6fb0",
+   "dasi": "#c8312b",
+   "lengan": "pendek",
+   "kumis": false
+  },
+  "pengejek": {
+   "kulit": "#c98d5e",
+   "warna": "#f4f4ee",
+   "celana": "#c8312b",
+   "celanaPendek": true,
+   "rambut": "#15100e",
+   "gayaRambut": "rapi",
+   "anak": true,
+   "dasi": "#c8312b",
+   "lengan": "pendek",
+   "kumis": false
+  },
+  "teman1": {
+   "kulit": "#e0b088",
+   "warna": "#f4f4ee",
+   "celana": "#c8312b",
+   "rok": "#c8312b",
+   "rambut": "#2a1a12",
+   "gayaRambut": "kuncir",
+   "anak": true,
+   "dasi": "#c8312b",
+   "lengan": "pendek",
+   "kumis": false
+  },
+  "teman2": {
+   "kulit": "#b9794e",
+   "warna": "#f4f4ee",
+   "celana": "#c8312b",
+   "celanaPendek": true,
+   "rambut": "#120d0c",
+   "gayaRambut": "rapi",
+   "anak": true,
+   "dasi": "#c8312b",
+   "lengan": "pendek",
+   "kumis": false
+  }
+ },
+ "scenes": [
+  {
+   "narasi": "Aku menemukan puluhan TELUR di pasir pantai, dan temanku mau mengambilnya.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.2,
+       0.9,
+       3.9
+      ],
+      "target": [
+       0.05,
+       0.3,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.6
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       0.9,
+       3.4
+      ],
+      "target": [
+       0.15,
+       0.3,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 0.6
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.36,
+     "aksi": "tunjuk",
+     "z": 0.1,
+     "hadap": 1,
+     "yaw": 0.7
+    },
+    {
+     "id": "pengejek",
+     "x": 0.82,
+     "aksi": "sombong",
+     "z": -0.5,
+     "hadap": -1,
+     "yaw": -0.5
+    }
+   ],
+   "waktu": "pagi",
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "gali": 1
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "judul",
+     "teks": "SARI & PENYU",
+     "sub": "Cerita Anak Pesisir",
+     "y": 0.105,
+     "skala": 0.8,
+     "mulai": 0.02,
+     "akhir": 0.78,
+     "rot": -4
+    }
+   ],
+   "durasi": 5.39
+  },
+  {
+   "narasi": "Namaku Sari, kelas empat SD, anak nelayan di pesisir Jawa.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       2.4,
+       4.2,
+       8.6
+      ],
+      "target": [
+       0,
+       0.8,
+       -4
+      ],
+      "fov": 46,
+      "aper": 0.5
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.4,
+       1.35,
+       5.8
+      ],
+      "target": [
+       -0.1,
+       1.05,
+       0
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.38,
+     "aksi": "lambai",
+     "z": 0,
+     "hadap": 1,
+     "yaw": 0.45
+    }
+   ],
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "potong",
+    "lama": 0
+   },
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "lokasi",
+     "teks": "PESISIR JAWA",
+     "mulai": 0.25,
+     "akhir": 1,
+     "y": 0.075
+    }
+   ],
+   "durasi": 5.11
+  },
+  {
+   "narasi": "Subuh itu, pukul 5, aku melihat jejak lebar di pasir, seperti bekas ban kecil.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.3,
+       1.3,
+       3.4
+      ],
+      "target": [
+       0,
+       0,
+       -1.2
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0,
+       1.1,
+       2.2
+      ],
+      "target": [
+       0,
+       0,
+       -1.8
+      ],
+      "fov": 46,
+      "aper": 0.8
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.22,
+     "aksi": "tunjuk_laut",
+     "z": 0.5,
+     "hadap": 1,
+     "yaw": 1.1
+    }
+   ],
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "geser-kiri",
+    "lama": 0.45
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "jejak": true,
+     "jejakDari": -3.0,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "JEJAK LEBAR",
+     "warna": "kuning",
+     "x": 0.5,
+     "y": 0.11,
+     "mulai": 0.3,
+     "rot": -2
+    }
+   ],
+   "durasi": 6.43
+  },
+  {
+   "narasi": "Di ujungnya ada lubang yang sudah ditimbun.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.7,
+       0.95,
+       3.9
+      ],
+      "target": [
+       -0.1,
+       0.3,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       -0.3,
+       1.0,
+       3.5
+      ],
+      "target": [
+       0,
+       0.3,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "aksi": "pikir",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.6
+    }
+   ],
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.4
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "jejak": true,
+     "jejakDari": -3.0
+    }
+   ],
+   "durasi": 3.18
+  },
+  {
+   "narasi": "Bimo, teman sekelasku, ikut melihatnya.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.2,
+       1.0,
+       4.6
+      ],
+      "target": [
+       0.1,
+       0.4,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.0,
+       4.0
+      ],
+      "target": [
+       0,
+       0.4,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "aksi": "pikir",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.6
+    },
+    {
+     "id": "pengejek",
+     "x": 0.98,
+     "aksi": "jalan",
+     "z": 0.2,
+     "jalan_ke": 0.72,
+     "mulai": 0.0,
+     "lama": 0.8,
+     "hadap": -1,
+     "aksi_akhir": "diam"
+    }
+   ],
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "geser-kanan",
+    "lama": 0.45
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "jejak": true,
+     "jejakDari": -3.0
+    }
+   ],
+   "durasi": 3.26
+  },
+  {
+   "narasi": "Bimo menggali pasirnya dan tertawa. \"Telur! Enak digoreng! Ambil saja!\"",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.1,
+       0.95,
+       4.0
+      ],
+      "target": [
+       0,
+       0.25,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.7
+     },
+     {
+      "t": 0.45,
+      "pos": [
+       0.2,
+       0.95,
+       3.9
+      ],
+      "target": [
+       0.05,
+       0.6,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 1.2
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.3,
+       0.95,
+       4.4
+      ],
+      "target": [
+       0.05,
+       0.82,
+       -0.3
+      ],
+      "fov": 44,
+      "aper": 1.5
+     }
+    ],
+    "goyang": 1
+   },
+   "fokus": "pengejek",
+   "aktor": [
+    {
+     "id": "pengejek",
+     "x": 0.62,
+     "aksi": "gali_pasir",
+     "z": -0.1,
+     "hadap": -1,
+     "yaw": -0.7,
+     "aksi_akhir": "tertawa",
+     "ganti": 0.5
+    },
+    {
+     "id": "hero",
+     "x": 0.16,
+     "aksi": "diam",
+     "z": 0.4,
+     "hadap": 1,
+     "yaw": 0.5
+    }
+   ],
+   "bubble": {
+    "oleh": "pengejek",
+    "teks": "Telur! Enak digoreng! Ambil saja!",
+    "mulai": 0.45
+   },
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "zoom",
+    "lama": 0.4
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "gali": [
+      0.1,
+      1
+     ]
+    }
+   ],
+   "garis": "fokus",
+   "durasi": 5.91
+  },
+  {
+   "narasi": "Aku tidak berteriak. Aku menimbun lubang itu lagi pelan-pelan, lalu menancapkan sebatang kayu sebagai tanda.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.6,
+       0.9,
+       3.4
+      ],
+      "target": [
+       0,
+       0.25,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 1.0
+     },
+     {
+      "t": 0.55,
+      "pos": [
+       -0.1,
+       0.85,
+       3.0
+      ],
+      "target": [
+       0.05,
+       0.25,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 1.0
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.3,
+       0.8,
+       2.7
+      ],
+      "target": [
+       0.1,
+       0.3,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 1.0
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.64,
+     "aksi": "gali_pasir",
+     "z": -0.1,
+     "hadap": -1,
+     "yaw": -0.6,
+     "aksi_akhir": "tanam",
+     "ganti": 0.55
+    },
+    {
+     "id": "pengejek",
+     "x": 0.14,
+     "aksi": "sombong",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.5
+    }
+   ],
+   "waktu": "pagi",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.5
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "gali": [
+      1,
+      0
+     ],
+     "kayu": true,
+     "kayuT": 4.6
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "SARANG DITANDAI",
+     "warna": "hijau",
+     "x": 0.5,
+     "y": 0.12,
+     "mulai": 0.72,
+     "rot": -3
+    }
+   ],
+   "durasi": 7.45
+  },
+  {
+   "narasi": "Tiap sore aku menjaga sarang itu, dan Bimo mengejekku makin KERAS.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -1.6,
+       1.1,
+       5.4
+      ],
+      "target": [
+       -0.1,
+       0.6,
+       -0.4
+      ],
+      "fov": 42,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       1.2,
+       1.1,
+       5.0
+      ],
+      "target": [
+       0.1,
+       0.6,
+       -0.4
+      ],
+      "fov": 42,
+      "aper": 0.8
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.38,
+     "aksi": "bangga",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.5
+    },
+    {
+     "id": "pengejek",
+     "x": 0.86,
+     "aksi": "tertawa",
+     "z": -0.4,
+     "hadap": -1,
+     "yaw": -0.4,
+     "mulai": 0.0
+    }
+   ],
+   "waktu": {
+    "dari": "siang",
+    "ke": "senja"
+   },
+   "trans": {
+    "jenis": "geser-atas",
+    "lama": 0.45
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "TIAP SORE",
+     "warna": "kuning",
+     "x": 0.5,
+     "y": 0.11,
+     "mulai": 0.1,
+     "rot": 2
+    }
+   ],
+   "durasi": 5.39
+  },
+  {
+   "narasi": "Hari demi hari berlalu. Dua bulan kemudian, pasir di sarang itu mulai bergerak.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.6,
+       1.1,
+       4.6
+      ],
+      "target": [
+       0,
+       0.3,
+       -0.3
+      ],
+      "fov": 44,
+      "aper": 0.7
+     },
+     {
+      "t": 0.55,
+      "pos": [
+       -0.2,
+       0.6,
+       2.6
+      ],
+      "target": [
+       0,
+       0.1,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 1.2
+     },
+     {
+      "t": 1,
+      "pos": [
+       0,
+       0.4,
+       2.0
+      ],
+      "target": [
+       0,
+       0.08,
+       -0.3
+      ],
+      "fov": 36,
+      "aper": 1.6
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.28,
+     "aksi": "kaget",
+     "z": 0.4,
+     "hadap": 1,
+     "yaw": 0.6
+    }
+   ],
+   "waktu": {
+    "dari": "senja",
+    "ke": "malam"
+   },
+   "trans": {
+    "jenis": "geser-kiri",
+    "lama": 0.45
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "bergerak": 0.45
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "waktu",
+     "teks": "2 BULAN KEMUDIAN",
+     "ikon": "bulan",
+     "y": 0.2,
+     "mulai": 0.02,
+     "akhir": 0.5
+    }
+   ],
+   "durasi": 7.16
+  },
+  {
+   "narasi": "Kamu tahu, satu sarang penyu bisa berisi hampir seratus telur.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.3,
+       0.9,
+       1.9
+      ],
+      "target": [
+       0,
+       0.08,
+       -0.3
+      ],
+      "fov": 44,
+      "aper": 1.2
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       0.6,
+       1.4
+      ],
+      "target": [
+       0,
+       0.08,
+       -0.3
+      ],
+      "fov": 38,
+      "aper": 1.5
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [],
+   "waktu": "siang",
+   "trans": {
+    "jenis": "potong",
+    "lama": 0
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "gali": 1,
+     "kayu": true
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "stat",
+     "angka": 100,
+     "awalan": "±",
+     "sub": "TELUR / SARANG",
+     "x": 0.5,
+     "y": 0.22,
+     "mulai": 0.25,
+     "skala": 0.85
+    }
+   ],
+   "durasi": 3.41
+  },
+  {
+   "narasi": "Pasir hangat mengeraminya sekitar enam puluh hari.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -1.2,
+       0.8,
+       3.8
+      ],
+      "target": [
+       0,
+       0.2,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 1.0
+     },
+     {
+      "t": 1,
+      "pos": [
+       1.0,
+       0.9,
+       3.6
+      ],
+      "target": [
+       0,
+       0.2,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 1.0
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.22,
+     "aksi": "bicara",
+     "z": 0.4,
+     "hadap": 1,
+     "yaw": 0.7
+    }
+   ],
+   "waktu": "siang",
+   "trans": {
+    "jenis": "geser-kanan",
+    "lama": 0.45
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "kartu": [
+    {
+     "jenis": "waktu",
+     "teks": "SEKITAR 60 HARI",
+     "ikon": "matahari",
+     "y": 0.2,
+     "mulai": 0.1,
+     "akhir": 0.8
+    }
+   ],
+   "durasi": 3.4
+  },
+  {
+   "narasi": "Semua penyu di Indonesia dilindungi undang-undang.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.4,
+       1.3,
+       5.0
+      ],
+      "target": [
+       -0.1,
+       0.8,
+       -0.5
+      ],
+      "fov": 44,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       0,
+       1.2,
+       4.2
+      ],
+      "target": [
+       0,
+       0.7,
+       -0.5
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "aksi": "bicara",
+     "z": 0.3,
+     "hadap": 1,
+     "yaw": 0.6
+    }
+   ],
+   "waktu": "cerah",
+   "trans": {
+    "jenis": "potong",
+    "lama": 0
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "stiker",
+     "ikon": "hati",
+     "x": 0.75,
+     "y": 0.3,
+     "ukuran": 170,
+     "mulai": 0.35,
+     "rot": 10
+    },
+    {
+     "jenis": "chip",
+     "teks": "PENYU DILINDUNGI UU",
+     "warna": "hijau",
+     "x": 0.5,
+     "y": 0.12,
+     "mulai": 0.15,
+     "rot": -2
+    }
+   ],
+   "durasi": 3.54
+  },
+  {
+   "narasi": "Para tukik menemukan laut dengan mengikuti lereng pantai dan cahaya bulan di air.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0,
+       1.8,
+       3.6
+      ],
+      "target": [
+       0.3,
+       0,
+       -3.0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.3,
+       1.2,
+       2.2
+      ],
+      "target": [
+       0.4,
+       0.0,
+       -3.4
+      ],
+      "fov": 44,
+      "aper": 0.8
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [],
+   "waktu": "malam",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.5
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "gali": 1,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "catatan",
+     "judul": "Tukik Mencari Laut",
+     "langkah": [
+      {
+       "ikon": "ombak",
+       "teks": "Ikuti lereng pantai"
+      },
+      {
+       "ikon": "bulan",
+       "teks": "Ikuti cahaya bulan di air"
+      }
+     ],
+     "kaki": "gelap, tanpa lampu",
+     "mulai": 0.05,
+     "durasiAnim": 3.4,
+     "y": 0.3,
+     "skala": 0.72
+    }
+   ],
+   "durasi": 5.31
+  },
+  {
+   "narasi": "Malam itu, puluhan tukik kecil keluar dan berlari ke laut.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0,
+       1.3,
+       2.8
+      ],
+      "target": [
+       0,
+       0.0,
+       -1.8
+      ],
+      "fov": 44,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0,
+       0.55,
+       0.7
+      ],
+      "target": [
+       0,
+       0.0,
+       -3.0
+      ],
+      "fov": 42,
+      "aper": 1.0
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [],
+   "waktu": "malam",
+   "trans": {
+    "jenis": "geser-atas",
+    "lama": 0.45
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "gali": 1,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "tukik",
+     "x": 0.5,
+     "z0": -0.3,
+     "z1": -3.2,
+     "skala": 3.0,
+     "n": 16,
+     "mulai": 0.05,
+     "akhir": 0.95,
+     "tunda": 0.4
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ],
+   "partikel": [
+    "kilau"
+   ],
+   "durasi": 5.97
+  },
+  {
+   "narasi": "Bimo berdiri diam, lalu mematikan senternya.",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.3,
+       1.0,
+       5.2
+      ],
+      "target": [
+       0,
+       0.6,
+       -0.3
+      ],
+      "fov": 42,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.0,
+       4.4
+      ],
+      "target": [
+       0,
+       0.7,
+       -0.3
+      ],
+      "fov": 40,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "pengejek",
+     "x": 0.66,
+     "aksi": "pegang_senter",
+     "z": 0.3,
+     "hadap": -1,
+     "yaw": -0.5,
+     "aksi_akhir": "senter_mati",
+     "ganti": 0.55
+    },
+    {
+     "id": "hero",
+     "x": 0.34,
+     "aksi": "senang",
+     "z": 0.2,
+     "hadap": 1,
+     "yaw": 0.5
+    }
+   ],
+   "waktu": "malam",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.5
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "gali": 1,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "tukik",
+     "x": 0.5,
+     "z0": -0.3,
+     "z1": -3.2,
+     "skala": 3.0,
+     "n": 6,
+     "mulai": 0.0,
+     "akhir": 1,
+     "tunda": 0.2
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ],
+   "durasi": 3.79
+  },
+  {
+   "narasi": "Pelan-pelan ia berbisik, \"Sari, boleh AKU ikut jaga?\"",
+   "set": "pantai",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.1,
+       1.1,
+       4.2
+      ],
+      "target": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 40,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.15,
+       3.4
+      ],
+      "target": [
+       0,
+       1.05,
+       0
+      ],
+      "fov": 36,
+      "aper": 0.9
+     }
+    ],
+    "goyang": 1
+   },
+   "aktor": [
+    {
+     "id": "pengejek",
+     "x": 0.62,
+     "aksi": "malu",
+     "z": 0.3,
+     "hadap": -1,
+     "yaw": -0.5
+    },
+    {
+     "id": "hero",
+     "x": 0.36,
+     "aksi": "tepuk",
+     "z": 0.2,
+     "hadap": 1,
+     "yaw": 0.5
+    },
+    {
+     "id": "teman1",
+     "x": 0.14,
+     "aksi": "lambai",
+     "z": 0.6,
+     "hadap": 1,
+     "yaw": 0.5
+    }
+   ],
+   "efek": "kilat",
+   "waktu": "malam",
+   "trans": {
+    "jenis": "fade",
+    "lama": 0.5
+   },
+   "props": [
+    {
+     "jenis": "sarang",
+     "x": 0.5,
+     "z": -0.3,
+     "skala": 1.5,
+     "kayu": true,
+     "gali": 1,
+     "sembunyiTelur": true
+    },
+    {
+     "jenis": "ombak",
+     "z0": -16,
+     "z1": -3.6,
+     "tinggi": 0.5,
+     "redam": 0,
+     "mulai": 0,
+     "akhir": 1
+    }
+   ],
+   "partikel": [
+    "kilau",
+    "kelopak"
+   ],
+   "sinar": 0.5,
+   "kartu": [
+    {
+     "jenis": "stiker",
+     "ikon": "bintang",
+     "x": 0.8,
+     "y": 0.24,
+     "ukuran": 150,
+     "mulai": 0.5,
+     "rot": 12
+    }
+   ],
+   "durasi": 2.7
+  }
+ ],
+ "voice": "suara/voice.mp3"
+}
