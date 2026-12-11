@@ -1,0 +1,101 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      cerita:
+        description: "Folder cerita (contoh: stories/003-sari-penyu)"
+        default: "stories/003-sari-penyu"
+      shard:
+        description: "Jumlah job paralel (1-15)"
+        default: "8"
+      rilis:
+        description: "Unggah juga ke GitHub Release?"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  rencana:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cek berkas suara
+        run: |
+          test -f "${{ inputs.cerita }}/storyboard.json" || { echo "storyboard.json tidak ada di ${{ inputs.cerita }}"; exit 1; }
+          test -f "${{ inputs.cerita }}/suara/voice.mp3" || { echo "voice.mp3 tidak ada! Unggah suara/voice.mp3 dulu."; exit 1; }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements-render.txt
+      - name: Bagi scene jadi shard
+        id: p
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, subprocess, sys
+          r = subprocess.check_output([sys.executable, "-m", "engine.cli", "rencana", "${{ inputs.cerita }}", "${{ inputs.shard }}"])
+          bagian = json.loads(r)
+          inc = [{"i": f"{k:02d}", "dari": a, "sampai": b} for k, (a, b) in enumerate(bagian)]
+          print("matrix=" + json.dumps({"include": inc}))
+          PY
+
+  render:
+    needs: rencana
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.rencana.outputs.matrix) }}
+    name: shard ${{ matrix.i }} (scene ${{ matrix.dari }}-${{ matrix.sampai }})
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements-render.txt
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - name: Render shard
+        run: python -m engine.cli shard "${{ inputs.cerita }}" ${{ matrix.dari }} ${{ matrix.sampai }} "out/shard-${{ matrix.i }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.i }}
+          path: out/shard-${{ matrix.i }}.mp4
+          retention-days: 1
+
+  gabung:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements-render.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: bagian
+          merge-multiple: true
+      - name: Gabung + campur audio
+        run: |
+          NAMA=$(basename "${{ inputs.cerita }}")
+          python -m engine.cli gabung "${{ inputs.cerita }}" "out/$NAMA.mp4" $(ls bagian/shard-*.mp4 | sort)
+          echo "NAMA=$NAMA" >> "$GITHUB_ENV"
+      - name: QA
+        run: python -m engine.cli qa "${{ inputs.cerita }}" || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/${{ env.NAMA }}.mp4
+      - name: GitHub Release
+        if: ${{ inputs.rilis }}
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: render-${{ github.run_number }}
+          name: ${{ env.NAMA }} (render #${{ github.run_number }})
+          files: out/${{ env.NAMA }}.mp4
