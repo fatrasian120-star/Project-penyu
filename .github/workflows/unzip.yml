@@ -1,0 +1,44 @@
+name: unzip
+# Taruh file .zip di root repo ATAU folder unggah/ (lewat web GitHub: Add file > Upload files).
+# Workflow ini membuka zip ke repo, menghapus zipnya, lalu commit otomatis.
+# Catatan: folder .github di dalam zip diabaikan (token tidak boleh mengubah workflow).
+# Zip harus berisi 2 entri atau lebih di tingkat atas (mis. tambah PEMBARUAN.txt), kalau tidak isinya dinaikkan satu tingkat.
+on:
+  push:
+    paths: ["*.zip", "unggah/*.zip"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: unzip
+  cancel-in-progress: false
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buka semua zip
+        run: |
+          shopt -s nullglob
+          zips=(*.zip unggah/*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then echo "Tidak ada zip."; exit 0; fi
+          for z in "${zips[@]}"; do
+            echo "== Membuka: $z"
+            tmp=$(mktemp -d); unzip -q -o "$z" -d "$tmp"
+            n=$(find "$tmp" -mindepth 1 -maxdepth 1 | wc -l)
+            if [ "$n" -eq 1 ] && [ -d "$(find "$tmp" -mindepth 1 -maxdepth 1)" ]; then src=$(find "$tmp" -mindepth 1 -maxdepth 1); else src="$tmp"; fi
+            rm -rf "$src/.github" "$src/__MACOSX"
+            find "$src" -name __pycache__ -prune -exec rm -rf {} + 2>/dev/null || true
+            cp -a "$src"/. .
+            git rm -q --cached -f "$z" 2>/dev/null || true
+            rm -f "$z"; rm -rf "$tmp"
+          done
+      - name: Commit hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Tidak ada perubahan."; else git commit -m "Buka zip unggahan" && git pull --rebase -q && git push; fi
